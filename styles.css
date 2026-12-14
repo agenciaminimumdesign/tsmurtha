@@ -1,0 +1,17 @@
+:root{--bg:#365739;--accent:#9FB89F;--white:#fff;box-sizing:border-box;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--white);font-family:"Poppins","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+/* Celular: largura total. Tablet/computador: coluna centralizada que cabe na altura da tela. */
+.card{container-type:inline-size;position:relative;width:min(100%,480px);width:min(100%,clamp(420px,calc(100dvh * .5645),600px));margin:0 auto;background:var(--bg);padding-bottom:22cqw;overflow:hidden}
+.in{position:relative;padding-top:49.5cqw}
+.logo{display:block;width:75cqw;height:auto;margin:0 auto}
+.btns{margin:10cqw auto 0;width:88.8cqw;display:flex;flex-direction:column;gap:2.1cqw}
+.btn{position:relative;display:flex;align-items:center;justify-content:center;height:12.7cqw;min-height:46px;border:.4cqw solid var(--white);border-width:max(.4cqw,2px);border-radius:99cqw;color:var(--white);text-decoration:none;font-weight:300;font-size:3.4cqw;font-size:max(3.4cqw,12px);letter-spacing:.3em;text-indent:.3em;text-transform:uppercase;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s}
+.btn img{position:absolute;left:6.2cqw;left:max(6.2cqw,20px);top:50%;width:7cqw;width:max(7cqw,24px);height:auto;transform:translateY(-50%);transition:filter .2s}
+.btn:active{background:var(--white);color:var(--bg)}
+.btn:active img{filter:invert(1) brightness(.3) sepia(1) hue-rotate(60deg) saturate(2)}
+@media (hover:hover){.btn:hover{background:var(--white);color:var(--bg)}.btn:hover img{filter:invert(1) brightness(.3) sepia(1) hue-rotate(60deg) saturate(2)}}
+.btn:focus-visible{outline:.6cqw solid var(--accent);outline-offset:.6cqw}
+@container (max-width:430px){.btn{letter-spacing:.2em;text-indent:.2em}}
+@media (prefers-reduced-motion:reduce){.btn,.btn img{transition:none}}
